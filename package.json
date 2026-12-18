@@ -1,0 +1,39 @@
+{
+  "name": "bizscan-mcp",
+  "version": "1.0.0",
+  "description": "BizScan MCP for Korean business verification — live NTS open/closed status, name search, food-safety records. stdio bridge to the hosted BizScan MCP server.",
+  "type": "module",
+  "bin": {
+    "bizscan-mcp": "bin/bizscan-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "kr.bizscan/bizscan",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "korea",
+    "business",
+    "business-registration",
+    "kyb",
+    "사업자번호",
+    "사업자조회",
+    "휴폐업"
+  ],
+  "homepage": "https://www.bizscan.kr/docs/guide",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dlrjsdl200-byte/bizscan-mcp.git"
+  },
+  "bugs": {
+    "email": "support@bizscan.kr"
+  },
+  "author": "BKLab (비케이랩) <contact@bizscan.kr>",
+  "license": "MIT"
+}
