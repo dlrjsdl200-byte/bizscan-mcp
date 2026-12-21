@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // bizscan-mcp — BizScan 원격 MCP 서버를 stdio로 쓰게 이어 주는 아주 작은 다리 (의존성 없음)
 // 명령 실행형(stdio) MCP만 지원하는 앱에서: npx -y bizscan-mcp
-//   BIZSCAN_API_KEY  (선택) 무료 키, 월 100건. 없으면 이 PC의 IP 기준 하루 10건
+//   BIZSCAN_API_KEY  (선택) 무료 키, 월 1,000 크레딧. 없으면 이 PC의 IP 기준 하루 10회
 //   BIZSCAN_MCP_URL  (선택) 기본 https://www.bizscan.kr/api/mcp
 // stdout에는 MCP 메시지만 쓴다. 안내·오류는 stderr로. 키는 어디에도 출력하지 않는다.
 import { createInterface } from "node:readline";

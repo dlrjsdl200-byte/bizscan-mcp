@@ -1,7 +1,7 @@
 {
   "name": "bizscan-mcp",
   "version": "1.0.0",
-  "description": "BizScan MCP for Korean business verification — live NTS open/closed status, name search, food-safety records. stdio bridge to the hosted BizScan MCP server.",
+  "description": "BizScan MCP for Korean business verification — live NTS open/closed status, name search, food-safety designation. stdio bridge to the hosted BizScan MCP server.",
   "type": "module",
   "bin": {
     "bizscan-mcp": "bin/bizscan-mcp.js"

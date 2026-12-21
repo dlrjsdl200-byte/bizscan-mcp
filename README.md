@@ -1,12 +1,12 @@
 # bizscan-mcp
 
-**BizScan** — 한국 사업자 확인 MCP. 사업자등록번호 또는 상호로 휴폐업·과세유형(국세청 실시간), 상호·대표자명·지역, 식품안심업소, 식품 행정처분을 확인합니다.
+**BizScan** — 한국 사업자 확인 MCP. 사업자등록번호 또는 상호로 휴폐업·과세유형(국세청 실시간), 상호·대표자명·지역, 식품안심업소 지정을 확인합니다.
 
-Korean business verification for AI agents: live National Tax Service open/closed status, business-name search, and food-safety records — with per-field `state`, source and as-of date so agents never read "no record" as "safe".
+Korean business verification for AI agents: live National Tax Service open/closed status, business-name search, and food-safety designation — with per-field `state`, source and as-of date so agents never read "no record" as "safe".
 
 ## 연결 (권장: 원격 주소)
 
-원격 MCP를 넣을 수 있는 앱은 이 패키지 없이 주소만 등록하세요. 첫 사용 때 BizScan 로그인 창이 뜹니다 (무료 가입, 월 100건).
+원격 MCP를 넣을 수 있는 앱은 이 패키지 없이 주소만 등록하세요. 첫 사용 때 BizScan 로그인 창이 뜹니다 (무료 가입, 월 1,000 크레딧).
 
 ```
 https://api.bizscan.kr/mcp
@@ -36,7 +36,7 @@ npx add-mcp https://api.bizscan.kr/mcp                               # 여러 �
 
 | 환경 변수 | 뜻 |
 |---|---|
-| `BIZSCAN_API_KEY` | 선택. 무료 키(월 100건) — https://www.bizscan.kr/dashboard 에서 발급 |
+| `BIZSCAN_API_KEY` | 선택. 무료 키(월 1,000 크레딧: 상태조회 1, 통합 요약 5) — https://www.bizscan.kr/dashboard 에서 발급 |
 | `BIZSCAN_MCP_URL` | 선택. 기본 `https://www.bizscan.kr/api/mcp` |
 
 의존성이 없는 작은 다리입니다. 메시지를 BizScan 원격 서버로 그대로 보내고 받은 응답을 돌려줄 뿐, 키를 저장하거나 출력하지 않습니다.
